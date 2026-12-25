@@ -1,0 +1,14 @@
+# Omit IDE config
+.vscode
+
+# Omit repository files
+admin.html
+
+# Omit repository files (temporal)
+data
+js
+auth.html
+profile.html
+projects.html
+translate.html
+index.txt
