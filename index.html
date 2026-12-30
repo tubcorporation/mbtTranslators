@@ -3,31 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mapsbytub Translators</title>
+    <title>mapsbytub Translation Portal</title>
+    <link rel="icon" type="image/png" href="img/icon.png">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header class="tub-banner">
-        <a href="index.html" class="brand" id="brand-link">
-            <span class="brand-pill" data-i18n="brand_name">mapsbytub</span>
-            <span data-i18n="portal_title">Translator Portal</span>
+        <a href="./" class="brand" id="brand-link">
+            <span class="brand-pill">mapsbytub</span>
+            <span>Translation Portal</span>
         </a>
+        <div class="nav-actions" id="nav-actions">
+            <a href="auth" class="btn btn-outline btn-sm" id="nav-login">Sign In</a>
+            <a href="auth?mode=register" class="btn btn-primary btn-sm" id="nav-register">Register</a>
+        </div>
     </header>
     <main class="container">
-        <div class="hero-panel">
-            <div>
-                <span class="brand-pill" data-i18n="hero_badge">Contribute</span>
-                <h1 data-i18n="hero_title">The official Translator portal of mapsbytub!</h1>
-                <p style="color:var(--text-muted);margin-top:0.85rem;" data-i18n="hero_subtitle">We're still developing this platform for everyone. We will announce its release date when it's ready.</p>
-                <p style="color:var(--text-muted);margin-top:0.85rem;" data-i18n="hero_subtitle">Powered by Tub Corporation, the same creator of "MCM Tuber (Minecraft Maps)."</p>
+        <section class="bento-grid">
+            <div class="hero-panel">
+                <div>
+                    <span class="brand-pill">Powered by Tub Corporation</span>
+                    <h1>Help us by suggesting translations!</h1>
+                    <p style="color:var(--text-muted);margin-top:0.85rem;max-width:56ch;">
+                        Collaborate on suggesting your translations from English to help MCM Tuber (Minecraft Maps) keep working daily!
+                    </p>
+                </div>
+                <div id="hero-cta" style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                    <a href="auth?mode=register" class="btn btn-primary" id="cta-register">Create Account</a>
+                    <a href="auth" class="btn btn-outline" id="cta-login">Sign In</a>
+                </div>
             </div>
-        </div>
+            <div class="stats-stack">
+                <div class="stat-tile">
+                    <div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;color:var(--sky);">Encrypted login</div>
+                    <div style="font-size:1.25rem;font-weight:700;margin-top:0.2rem;">Your account is secured</div>
+                    <p style="color:var(--text-muted);font-size:0.88rem;margin-top:0.25rem;">
+                        Create an account or login for free to start working. We don't need any data: only an email and strong password for your account. 
+                    </p>
+                </div>
+                <div class="stat-tile">
+                    <div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;color:var(--lime-ink);">Interactive editor</div>
+                    <div style="font-size:1.25rem;font-weight:700;margin-top:0.2rem;">Suggest and vote</div>
+                    <p style="color:var(--text-muted);font-size:0.88rem;margin-top:0.25rem;">
+                        Use <code>+1 / -1</code> to vote for others' suggestions while preserving <code>%%tokens%%</code> formatting tags.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="steps-grid">
+            <article class="tub-card">
+                <span class="mono" style="font-size:0.78rem;color:var(--sky);font-weight:700;">01 / ACCOUNT</span>
+                <h2 style="font-size:1.12rem;margin:0.35rem 0;">Translator Account</h2>
+                <p style="color:var(--text-muted);font-size:0.9rem;">Sign in with a verified account. Your public alias
+                    is imported from your profile.</p>
+            </article>
+            <article class="tub-card">
+                <span class="mono" style="font-size:0.78rem;color:var(--sky);font-weight:700;">02 / SCOPE</span>
+                <h2 style="font-size:1.12rem;margin:0.35rem 0;">Pick Map &amp; Language</h2>
+                <p style="color:var(--text-muted);font-size:0.9rem;">Choose a project and target language to
+                    review formatting tokens.</p>
+            </article>
+            <article class="tub-card">
+                <span class="mono" style="font-size:0.78rem;color:var(--lime-ink);font-weight:700;">03 / REVIEW</span>
+                <h2 style="font-size:1.12rem;margin:0.35rem 0;">Suggest &amp; Vote</h2>
+                <p style="color:var(--text-muted);font-size:0.9rem;">Submit translation suggestions while keeping
+                    <code>%%tokens%%</code> intact for approval.
+                </p>
+            </article>
+        </section>
     </main>
     <footer class="tub-footer">
         <div class="tub-footer-inner">
             <div class="footer-brand">
-                <img
-                    src="https://yt3.googleusercontent.com/L2U2bHTQ3-4DnWd8e7PWxIFhLo80zmxm8ENIZaRZVSSIrfVWVJ9CE9SMpMng_AGJiH32h8LLFA=s160-c-k-c0x00ffffff-no-rj">
+                <img src="img/icon.png" alt="Tub Corporation logo" />
                 <div>
                     <span class="footer-powered-label">Powered by</span>
                     <span class="footer-brand-name">Tub Corporation</span>
@@ -37,23 +85,34 @@
             <nav class="footer-socials" aria-label="Social media links">
                 <a href="https://sites.google.com/view/mapsbytub" target="_blank" rel="noopener"
                     class="footer-social-link">
-                    <img src="https://www.google.com/s2/favicons?domain=sites.google.com&sz=32" alt="" />
-                    <span>Site</span>
+                    <img src="https://www.google.com/s2/favicons?domain=sites.google.com&sz=32" alt="">
                 </a>
-                <a href="https://www.youtube.com" target="_blank" rel="noopener" class="footer-social-link">
-                    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=32" alt="" />
-                    <span>YouTube</span>
+                <a href="https://youtube.com/@mcmtuber/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=32" alt="">
                 </a>
-                <a href="https://x.com" target="_blank" rel="noopener" class="footer-social-link">
-                    <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" alt="" />
-                    <span>X</span>
+                <a href="https://facebook.com/mapsbytub/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=facebook.com&sz=32" alt="">
                 </a>
-                <a href="https://discord.com" target="_blank" rel="noopener" class="footer-social-link">
-                    <img src="https://www.google.com/s2/favicons?domain=discord.com&sz=32" alt="" />
-                    <span>Discord</span>
+                <a href="https://instagram.com/TubCorporation/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="">
+                </a>
+                <a href="https://discord.com/invite/C7aFhz3pEf/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=discord.com&sz=32" alt="">
+                </a>
+                <a href="https://whatsapp.com/channel/0029VaW4AToKwqSQhc3p1B1n" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=whatsapp.com&sz=32" alt="">
                 </a>
             </nav>
         </div>
+        <div class="footer-legal-row">
+            <nav class="footer-legal-links" aria-label="Legal information">
+                <a href="#privacy-policy" class="footer-legal-link" data-legal-open="privacy">Privacy Policy</a>
+                <span aria-hidden="true">·</span>
+                <a href="#terms-of-use" class="footer-legal-link" data-legal-open="terms">Terms of Use</a>
+            </nav>
+        </div>
     </footer>
+    <script type="module" src="js/logged-user-header.js"></script>
+    <script src="js/legal-modal.js"></script>
 </body>
 </html>

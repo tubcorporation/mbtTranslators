@@ -1,14 +1,35 @@
-# Omit IDE config
-.vscode
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+!*.code-workspace
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Other IDEs
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs & Git-SCM temp files
+*.log
+*.tmp
+*.temp
+*.orig
+*~
+
+# Tools
+node_modules/
+.env
 
 # Omit repository files
-admin.html
-
-# Omit repository files (temporal)
-data
-js
-auth.html
-profile.html
-projects.html
-translate.html
-index.txt

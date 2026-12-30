@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - mapsbytub Translation Portal</title>
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="tub-banner">
+        <a href="./" class="brand" id="brand-link">
+            <span class="brand-pill">mapsbytub</span>
+            <span>Translation Portal</span>
+        </a>
+        <div class="nav-actions">
+            <span id="role-pill" class="btn btn-outline btn-sm"></span>
+            <a href="projects" class="btn btn-outline btn-sm" id="nav-projects">Projects</a>
+            <button onclick="logoutUser()" class="btn btn-danger btn-sm">Sign Out</button>
+        </div>
+    </header>
+    <main class="container" style="max-width:760px;">
+        <div class="page-head">
+            <div>
+                <h1>My Profile</h1>
+                <p>Manage your public display name, username, password, active sessions, or delete your account.</p>
+            </div>
+        </div>
+        <div id="alert-box" class="alert"></div>
+        <section class="tub-card" style="margin-bottom:1.15rem;">
+            <h2 style="font-size:1.12rem;margin-bottom:0.9rem;">Identity</h2>
+            <p id="user-email-label" class="mono" style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.9rem;"></p>
+            <div class="form-group">
+                <label for="display-name">Public display name</label>
+                <input type="text" id="display-name" class="form-control" maxlength="40" required />
+            </div>
+            <div class="form-group">
+                <label for="username-input">Username (@username)</label>
+                <input type="text" id="username-input" class="form-control" minlength="3" maxlength="24"
+                    pattern="[a-z0-9_]{3,24}" required />
+            </div>
+            <button onclick="saveProfileData()" class="btn btn-primary">Save profile</button>
+        </section>
+        <section class="tub-card" style="margin-bottom:1.15rem;">
+            <h2 style="font-size:1.12rem;margin-bottom:0.9rem;">Change password</h2>
+            <div class="form-group">
+                <label for="new-password">New password (min. 8 characters)</label>
+                <input type="password" id="new-password" class="form-control" minlength="8" />
+            </div>
+            <div class="form-group">
+                <label for="confirm-new-password">Confirm new password</label>
+                <input type="password" id="confirm-new-password" class="form-control" minlength="8" />
+            </div>
+            <button onclick="updatePassword()" class="btn btn-outline">Update password</button>
+        </section>
+        <section class="tub-card" style="margin-bottom:1.15rem;">
+            <h2 style="font-size:1.12rem;margin-bottom:0.35rem;">Active sessions</h2>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:0.9rem;">
+                Log out from other browsers/devices while staying signed in here, or sign out everywhere.
+            </p>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                <button onclick="signOutOtherDevices()" class="btn btn-outline">Sign out other devices</button>
+                <button onclick="signOutAllDevices()" class="btn btn-danger">Sign out all devices</button>
+            </div>
+        </section>
+        <section class="tub-card" style="border-color:#fca5a5;">
+            <h2 style="font-size:1.12rem;color:var(--danger);margin-bottom:0.35rem;">Danger zone</h2>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:0.9rem;">Deleting your account is
+                permanent and cannot be undone.</p>
+            <button onclick="deleteAccount()" class="btn btn-danger">Delete account permanently</button>
+        </section>
+    </main>
+    <footer class="tub-footer">
+        <div class="tub-footer-inner">
+            <div class="footer-brand">
+                <img src="img/icon.png" alt="Tub Corporation logo" />
+                <div>
+                    <span class="footer-powered-label">Powered by</span>
+                    <span class="footer-brand-name">Tub Corporation</span>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; Tub Corporation - 2027</p>
+            <nav class="footer-socials" aria-label="Social media links">
+                <a href="https://sites.google.com/view/mapsbytub" target="_blank" rel="noopener"
+                    class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=sites.google.com&sz=32" alt="">
+                </a>
+                <a href="https://youtube.com/@mcmtuber/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=32" alt="">
+                </a>
+                <a href="https://facebook.com/mapsbytub/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=facebook.com&sz=32" alt="">
+                </a>
+                <a href="https://instagram.com/TubCorporation/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="">
+                </a>
+                <a href="https://discord.com/invite/C7aFhz3pEf/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=discord.com&sz=32" alt="">
+                </a>
+                <a href="https://whatsapp.com/channel/0029VaW4AToKwqSQhc3p1B1n" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=whatsapp.com&sz=32" alt="">
+                </a>
+            </nav>
+        </div>
+        <div class="footer-legal-row">
+            <nav class="footer-legal-links" aria-label="Legal information">
+                <a href="#privacy-policy" class="footer-legal-link" data-legal-open="privacy">Privacy Policy</a>
+                <span aria-hidden="true">·</span>
+                <a href="#terms-of-use" class="footer-legal-link" data-legal-open="terms">Terms of Use</a>
+            </nav>
+        </div>
+    </footer>
+    <script type="module" src="js/user-profile.js"></script>
+    <script src="js/legal-modal.js"></script>
+</body>
+</html>

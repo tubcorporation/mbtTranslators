@@ -21,7 +21,7 @@ The following behaviors are strictly prohibited:
 - Harassment, hate speech, discrimination, insults, or personal attacks.
 - Spam, malicious voting manipulation, or submitting intentionally false, offensive, or trolling translations.
 - Creating multiple accounts to bypass limits or manipulate votes.
-- Attempting to exploit, abuse, or disrupt the portal, its authentication system, or the official Supabase instance.
+- Attempting to exploit, abuse, or disrupt the portal, its authentication system, or the official Firebase instance.
 - Impersonating **Tub Corporation**, **MCM Tuber (Minecraft Maps) / mapsbytub**, or other users.
 
 ## Enforcement

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - mapsbytub Translation Portal</title>
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="tub-banner">
+        <a href="./" class="brand" id="brand-link">
+            <span class="brand-pill">mapsbytub</span>
+            <span>Translation Portal</span>
+        </a>
+        <div class="nav-actions">
+            <a href="./" class="btn btn-outline btn-sm" id="nav-home">Home</a>
+        </div>
+    </header>
+    <main class="container">
+        <section class="auth-split" style="grid-template-columns:minmax(0,560px);justify-content:center;">
+            <div class="tub-card" style="padding:1.75rem;">
+                <div class="auth-tabs" role="tablist">
+                    <button type="button" class="auth-tab active" id="tab-login" onclick="switchMode('login')">Sign In</button>
+                    <button type="button" class="auth-tab" id="tab-register" onclick="switchMode('register')">Register</button>
+                    <button type="button" class="auth-tab" id="tab-reset" onclick="switchMode('reset')">Reset Password</button>
+                </div>
+                <div id="alert-box" class="alert" role="alert"></div>
+                <form id="auth-form" autocomplete="on" novalidate>
+                    <div class="form-group" id="name-group" style="display:none;">
+                        <label for="translator-name">Public display name</label>
+                        <input type="text" id="translator-name" class="form-control" maxlength="40"
+                            autocomplete="nickname" placeholder="e.g. Your Name" />
+                    </div>
+                    <div class="form-group" id="username-group" style="display:none;">
+                        <label for="translator-username">Username</label>
+                        <input type="text" id="translator-username" class="form-control" minlength="3" maxlength="24"
+                            pattern="[a-zA-Z0-9_]{3,24}" autocomplete="username" placeholder="e.g. your_name" />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email address (login by email only)</label>
+                        <input type="email" id="email" class="form-control" required maxlength="160"
+                            autocomplete="email" placeholder="you@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-row">
+                            <input type="password" id="password" class="form-control" required minlength="8"
+                                maxlength="128" autocomplete="current-password" placeholder="At least 8 characters" />
+                            <button type="button" class="toggle-pass-btn"
+                                onclick="toggleVisibility('password', this)">Show</button>
+                        </div>
+                        <div id="register-strength" style="display:none;">
+                            <div class="strength-bars">
+                                <span class="strength-bar"></span><span class="strength-bar"></span><span
+                                    class="strength-bar"></span><span class="strength-bar"></span>
+                            </div>
+                            <div id="strength-label"
+                                style="font-size:0.78rem;color:var(--text-muted);margin-top:0.3rem;">Strength: Weak
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group" id="confirm-password-group" style="display:none;">
+                        <label for="confirm-password">Confirm password</label>
+                        <div class="input-row">
+                            <input type="password" id="confirm-password" class="form-control" minlength="8"
+                                maxlength="128" autocomplete="new-password" placeholder="Repeat password" />
+                            <button type="button" class="toggle-pass-btn"
+                                onclick="toggleVisibility('confirm-password', this)">Show</button>
+                        </div>
+                    </div>
+                    <p id="register-legal-notice" style="display:none;font-size:0.82rem;color:var(--text-muted);margin-bottom:0.9rem;line-height:1.45;">
+                        By registering, you agree to our
+                        <a href="#terms-of-use" class="footer-legal-link" data-legal-open="terms">Terms of Use</a>,
+                        <a href="#privacy-policy" class="footer-legal-link" data-legal-open="privacy">Privacy Policy</a>,
+                        and confirm that you are at least <strong>14 years old</strong> to use <strong>mapsbytub Translator Portal</strong>.
+                    </p>
+                    <button type="submit" id="submit-btn" class="btn btn-primary" style="width:100%;">Sign In</button>
+                </form>
+
+                <div id="reset-panel" style="display:none;">
+                    <div id="request-reset-box">
+                        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:1rem;">
+                            We will send an official Firebase recovery link. For privacy, the response does not
+                            reveal account existence.
+                        </p>
+                        <div class="form-group">
+                            <label for="reset-email">Email address</label>
+                            <input type="email" id="reset-email" class="form-control" maxlength="160"
+                                placeholder="you@example.com" />
+                        </div>
+                        <button type="button" id="send-reset-btn" class="btn btn-outline" style="width:100%;"
+                            onclick="sendRecoveryEmail()">Send recovery link</button>
+                    </div>
+                    <div id="update-password-box" style="display:none;">
+                        <div class="alert alert-success" style="display:block;">Recovery session verified. Set your new
+                            password below.</div>
+                        <div class="form-group">
+                            <label for="new-password">New password (min. 8 characters)</label>
+                            <div class="input-row">
+                                <input type="password" id="new-password" class="form-control" minlength="8"
+                                    maxlength="128" autocomplete="new-password" />
+                                <button type="button" class="toggle-pass-btn"
+                                    onclick="toggleVisibility('new-password', this)">Show</button>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="new-password-confirm">Confirm new password</label>
+                            <div class="input-row">
+                                <input type="password" id="new-password-confirm" class="form-control" minlength="8"
+                                    maxlength="128" autocomplete="new-password" />
+                                <button type="button" class="toggle-pass-btn"
+                                    onclick="toggleVisibility('new-password-confirm', this)">Show</button>
+                            </div>
+                        </div>
+                        <button type="button" id="save-new-pass-btn" class="btn btn-primary" style="width:100%;"
+                            onclick="completePasswordReset()">Save new password</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="tub-footer">
+        <div class="tub-footer-inner">
+            <div class="footer-brand">
+                <img src="img/icon.png" alt="Tub Corporation logo" />
+                <div>
+                    <span class="footer-powered-label">Powered by</span>
+                    <span class="footer-brand-name">Tub Corporation</span>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; Tub Corporation - 2027</p>
+            <nav class="footer-socials" aria-label="Social media links">
+                <a href="https://sites.google.com/view/mapsbytub" target="_blank" rel="noopener"
+                    class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=sites.google.com&sz=32" alt="">
+                </a>
+                <a href="https://youtube.com/@mcmtuber/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=32" alt="">
+                </a>
+                <a href="https://facebook.com/mapsbytub/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=facebook.com&sz=32" alt="">
+                </a>
+                <a href="https://instagram.com/TubCorporation/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="">
+                </a>
+                <a href="https://discord.com/invite/C7aFhz3pEf/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=discord.com&sz=32" alt="">
+                </a>
+                <a href="https://whatsapp.com/channel/0029VaW4AToKwqSQhc3p1B1n" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=whatsapp.com&sz=32" alt="">
+                </a>
+            </nav>
+        </div>
+        <div class="footer-legal-row">
+            <nav class="footer-legal-links" aria-label="Legal information">
+                <a href="#privacy-policy" class="footer-legal-link" data-legal-open="privacy">Privacy Policy</a>
+                <span aria-hidden="true">·</span>
+                <a href="#terms-of-use" class="footer-legal-link" data-legal-open="terms">Terms of Use</a>
+            </nav>
+        </div>
+    </footer>
+    <script type="module" src="js/auth.js"></script>
+    <script src="js/legal-modal.js"></script>
+</body>
+</html>

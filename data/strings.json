@@ -1,0 +1,1789 @@
+{
+    "projects": [
+        {
+            "id": "general",
+            "title": "General strings",
+            "description": "",
+            "version": "v3.0",
+            "year": "---",
+            "image": "img/banners/general-strings.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": [
+                {
+                    "name": "Rules",
+                    "strings": [
+                        {
+                            "key": "rules_title",
+                            "source": "Rules"
+                        },
+                        {
+                            "key": "rules_desc",
+                            "source": "%%bold%%1. %%normal%%Play in Adventure.\n%%bold%%2. %%normal%%Difficulty: Peaceful.\n%%bold%%3. %%normal%%NO CHEATING.\n%%bold%%4. %%normal%%No explode the map.\n%%bold%%5. %%normal%%Enjoy!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Credits",
+                    "strings": [
+                        {
+                            "key": "credits_title",
+                            "source": "Credits"
+                        }
+                    ]
+                },
+                {
+                    "name": "Map",
+                    "strings": [
+                        {
+                            "key": "map_title",
+                            "source": "%%mapName%%\nBy %%creators%%\n(%%version%%)"
+                        }
+                    ]
+                },
+                {
+                    "name": "More Maps",
+                    "strings": [
+                        {
+                            "key": "moreMaps_title",
+                            "source": "More Maps"
+                        },
+                        {
+                            "key": "moreMaps_desc",
+                            "source": "Check out more creations by MCM Tuber at these links:"
+                        }
+                    ]
+                },
+                {
+                    "name": "Social Media",
+                    "strings": [
+                        {
+                            "key": "socialMed_title",
+                            "source": "Social Media"
+                        },
+                        {
+                            "key": "socialMed_whatsapp",
+                            "source": "%%green%%WhatsApp Channel:"
+                        },
+                        {
+                            "key": "socialMed_website",
+                            "source": "%%cyan%%Website:"
+                        }
+                    ]
+                },
+                {
+                    "name": "Issues",
+                    "strings": [
+                        {
+                            "key": "issues_title",
+                            "source": "Issues?"
+                        },
+                        {
+                            "key": "issues_desc",
+                            "source": "If you need help with maps or else, go to the following link:"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "changelog_title",
+                            "source": "Changelog"
+                        },
+                        {
+                            "key": "changelog_new",
+                            "source": "%%bold%%WHAT'S NEW? (%%version%%):"
+                        },
+                        {
+                            "key": "changelog_updated",
+                            "source": "%%bold%%%%cursive%%UPDATED: %%monthAbbr%%. %%day%%, %%year%%."
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "startSign",
+                            "source": "Start"
+                        },
+                        {
+                            "key": "thanksForPlayingSign",
+                            "source": "Thanks for playing!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Months",
+                    "strings": [
+                        {
+                            "key": "month_Jan",
+                            "source": "January"
+                        },
+                        {
+                            "key": "month_JanAbbr",
+                            "source": "Jan"
+                        },
+                        {
+                            "key": "month_Feb",
+                            "source": "February"
+                        },
+                        {
+                            "key": "month_FebAbbr",
+                            "source": "Feb"
+                        },
+                        {
+                            "key": "month_Mar",
+                            "source": "March"
+                        },
+                        {
+                            "key": "month_MarAbbr",
+                            "source": "Mar"
+                        },
+                        {
+                            "key": "month_Apr",
+                            "source": "April"
+                        },
+                        {
+                            "key": "month_AprAbbr",
+                            "source": "April"
+                        },
+                        {
+                            "key": "month_May",
+                            "source": "May"
+                        },
+                        {
+                            "key": "month_MayAbbr",
+                            "source": "May"
+                        },
+                        {
+                            "key": "month_Jun",
+                            "source": "June"
+                        },
+                        {
+                            "key": "month_JunAbbr",
+                            "source": "Jun"
+                        },
+                        {
+                            "key": "month_Jul",
+                            "source": "July"
+                        },
+                        {
+                            "key": "month_JulAbbr",
+                            "source": "Jul"
+                        },
+                        {
+                            "key": "month_Aug",
+                            "source": "August"
+                        },
+                        {
+                            "key": "month_AugAbbr",
+                            "source": "Aug"
+                        },
+                        {
+                            "key": "month_Sept",
+                            "source": "September"
+                        },
+                        {
+                            "key": "month_SeptAbbr",
+                            "source": "Sept"
+                        },
+                        {
+                            "key": "month_Oct",
+                            "source": "October"
+                        },
+                        {
+                            "key": "month_OctAbbr",
+                            "source": "Oct"
+                        },
+                        {
+                            "key": "month_Nov",
+                            "source": "November"
+                        },
+                        {
+                            "key": "month_NovAbbr",
+                            "source": "Nov"
+                        },
+                        {
+                            "key": "month_Dec",
+                            "source": "December"
+                        },
+                        {
+                            "key": "month_DecAbbr",
+                            "source": "Dec"
+                        }
+                    ]
+                },
+                {
+                    "name": "RAW Commands",
+                    "strings": [
+                        {
+                            "key": "title_presents",
+                            "source": "%%creator%% presents"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "mcpe-escape-room",
+            "title": "MCPE Escape Room",
+            "description": "",
+            "version": "v2.1",
+            "year": 2019,
+            "image": "img/banners/mcpe-escape-room-1.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "mcpe-escape-room-2",
+            "title": "MCPE Escape Room 2",
+            "description": "",
+            "version": "v1.1",
+            "year": 2019,
+            "image": "img/banners/mcpe-escape-room-2.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to MCPE Escape Room 2! A simple puzzle map in which you have to solve them to escape. Find buttons, open doors... Everything you need is in there... Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "General",
+                    "strings": [
+                        {
+                            "key": "general_safe_zone",
+                            "source": "%%bold%%%%lime%%Safe Zone"
+                        },
+                        {
+                            "key": "general_start",
+                            "source": "Start"
+                        },
+                        {
+                            "key": "general_objective_carrot",
+                            "source": "%%orange%%Objective: %%white%%Use the carrot to move the pig to the end."
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "changelog_v1.1",
+                            "source": "- Support for 1.20.\n- Fixed some bugs.\n- Added animation for the camera.\n- Added new puzzles.\n- Changed lobby's design.\n- Changed submission's brief introduction, description, screenshots, installation description and banner."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "mcpe-escape-room-3",
+            "title": "MCPE Escape Room 3",
+            "description": "",
+            "version": "v1.1",
+            "year": 2020,
+            "image": "img/banners/mcpe-escape-room-3.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "troll-quest",
+            "title": "Troll Quest",
+            "description": "",
+            "version": "v1.2",
+            "year": 2020,
+            "image": "img/banners/troll-quest.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison",
+            "title": "Escape From The Prison",
+            "description": "",
+            "version": "v2.1",
+            "year": 2020,
+            "image": "img/banners/escape-from-the-prison-1.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "mcpe-escape-room-4",
+            "title": "MCPE Escape Room 4",
+            "description": "",
+            "version": "v1.1",
+            "year": 2020,
+            "image": "img/banners/mcpe-escape-room-4.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "mcpe-escape-room-5",
+            "title": "MCPE Escape Room 5",
+            "description": "",
+            "version": "v1.1",
+            "year": 2020,
+            "image": "img/banners/mcpe-escape-room-5.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "troll-quest-2",
+            "title": "Troll Quest 2",
+            "description": "",
+            "version": "v1.1",
+            "year": 2020,
+            "image": "img/banners/troll-quest-2.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-2",
+            "title": "Escape From The Prison 2",
+            "description": "",
+            "version": "v1.3",
+            "year": 2020,
+            "image": "img/banners/escape-from-the-prison-2.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "troll-quest-3",
+            "title": "Troll Quest 3",
+            "description": "",
+            "version": "v1.3",
+            "year": 2020,
+            "image": "img/banners/troll-quest-3.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "library-escape",
+            "title": "Library Escape",
+            "description": "",
+            "version": "v1.2",
+            "year": 2021,
+            "image": "img/banners/library-escape.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-3",
+            "title": "Escape From The Prison 3",
+            "description": "",
+            "version": "v1.4",
+            "year": 2021,
+            "image": "img/banners/escape-from-the-prison-3.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "mcpe-escape-room-unusual-worlds",
+            "title": "MCPE Escape Room: Unusual Worlds",
+            "description": "",
+            "version": "v1.2",
+            "year": 2021,
+            "image": "img/banners/mcpe-escape-room-unusual-worlds.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "mcpe-escape-room-odyssey",
+            "title": "MCPE Escape Room: Odyssey",
+            "description": "",
+            "version": "v1.0",
+            "year": 2021,
+            "image": "img/banners/mcpe-escape-room-odyssey.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-4",
+            "title": "Escape From The Prison 4",
+            "description": "",
+            "version": "v1.0",
+            "year": 2022,
+            "image": "img/banners/escape-from-the-prison-4.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-back-to-origins",
+            "title": "Escape From The Prison: Back To Origins",
+            "description": "",
+            "version": "v1.4",
+            "year": 2023,
+            "image": "img/banners/escape-from-the-prison-back-to-origins.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "troll-quest-4",
+            "title": "Troll Quest 4",
+            "description": "",
+            "version": "v1.0",
+            "year": 2023,
+            "image": "img/banners/troll-quest-4.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-mini",
+            "title": "Escape From The Prison: Mini",
+            "description": "",
+            "version": "v1.0",
+            "year": 2023,
+            "image": "img/banners/escape-from-the-prison-mini.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "troll-quest-5",
+            "title": "Troll Quest 5",
+            "description": "",
+            "version": "v1.0",
+            "year": 2024,
+            "image": "img/banners/troll-quest-5.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "tub-game-center",
+            "title": "Tub Game Center",
+            "description": "",
+            "version": "v1.91",
+            "year": 2024,
+            "image": "img/banners/tub-game-center.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-5",
+            "title": "Escape From The Prison 5",
+            "description": "",
+            "version": "v1.4",
+            "year": 2024,
+            "image": "img/banners/escape-from-the-prison-5.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-unusual-worlds",
+            "title": "Escape From The Prison: Unusual Worlds",
+            "description": "",
+            "version": "v1.31",
+            "year": 2024,
+            "image": "img/banners/escape-from-the-prison-unusual-worlds.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "mcpe-escape-room-back-to-origins",
+            "title": "MCPE Escape Room: Back To Origins",
+            "description": "",
+            "version": "v1.1",
+            "year": 2024,
+            "image": "img/banners/mcpe-escape-room-back-to-origins.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "tub-game-center-2",
+            "title": "Tub Game Center 2: The Quest",
+            "description": "",
+            "version": "v1.0",
+            "year": 2025,
+            "image": "img/banners/tub-game-center-2.png",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        },
+        {
+            "id": "escape-from-the-prison-odyssey",
+            "title": "Escape From The Prison: Odyssey",
+            "description": "",
+            "version": "v1.0",
+            "year": 2026,
+            "image": "img/banners/escape-from-the-prison-odyssey.jpg",
+            "targetLanguages": [
+                {
+                    "code": "es",
+                    "name": "Español"
+                },
+                {
+                    "code": "eu",
+                    "name": "Euskera"
+                },
+                {
+                    "code": "de",
+                    "name": "Deutsch"
+                },
+                {
+                    "code": "ca",
+                    "name": "Català"
+                },
+                {
+                    "code": "fr",
+                    "name": "Français"
+                },
+                {
+                    "code": "pt",
+                    "name": "Português"
+                },
+                {
+                    "code": "it",
+                    "name": "Italiano"
+                },
+                {
+                    "code": "sv",
+                    "name": "Svenska"
+                },
+                {
+                    "code": "ru",
+                    "name": "Русский"
+                },
+                {
+                    "code": "el",
+                    "name": "Ελληνικά"
+                },
+                {
+                    "code": "no",
+                    "name": "Norsk"
+                },
+                {
+                    "code": "tr",
+                    "name": "Türkçe"
+                }
+            ],
+            "sections": []
+        }
+    ]
+}

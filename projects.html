@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - mapsbytub Translation Portal</title>
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="tub-banner">
+        <a href="./" class="brand" id="brand-link">
+            <span class="brand-pill">mapsbytub</span>
+            <span>Translation Portal</span>
+        </a>
+        <div class="nav-actions">
+            <span id="user-pill" class="btn btn-outline btn-sm"></span>
+            <a href="profile" class="btn btn-outline btn-sm" id="nav-profile">My Profile</a>
+            <button onclick="logoutUser()" class="btn btn-danger btn-sm">Sign Out</button>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-head">
+            <div>
+                <h1>Select a project:</h1>
+                <p>Choose a map and language to submit translation suggestions.</p>
+            </div>
+        </div>
+        <div id="projects-container"
+            style="display:grid;grid-template-columns:repeat(auto-fill,minmax(315px,1fr));gap:1.25rem;">
+            <p style="color:var(--text-muted);">Loading projects...</p>
+        </div>
+    </main>
+    <footer class="tub-footer">
+        <div class="tub-footer-inner">
+            <div class="footer-brand">
+                <img src="img/icon.png" alt="Tub Corporation logo" />
+                <div>
+                    <span class="footer-powered-label">Powered by</span>
+                    <span class="footer-brand-name">Tub Corporation</span>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; Tub Corporation - 2027</p>
+            <nav class="footer-socials" aria-label="Social media links">
+                <a href="https://sites.google.com/view/mapsbytub" target="_blank" rel="noopener"
+                    class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=sites.google.com&sz=32" alt="">
+                </a>
+                <a href="https://youtube.com/@mcmtuber/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=32" alt="">
+                </a>
+                <a href="https://facebook.com/mapsbytub/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=facebook.com&sz=32" alt="">
+                </a>
+                <a href="https://instagram.com/TubCorporation/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="">
+                </a>
+                <a href="https://discord.com/invite/C7aFhz3pEf/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=discord.com&sz=32" alt="">
+                </a>
+                <a href="https://whatsapp.com/channel/0029VaW4AToKwqSQhc3p1B1n" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=whatsapp.com&sz=32" alt="">
+                </a>
+            </nav>
+        </div>
+        <div class="footer-legal-row">
+            <nav class="footer-legal-links" aria-label="Legal information">
+                <a href="#privacy-policy" class="footer-legal-link" data-legal-open="privacy">Privacy Policy</a>
+                <span aria-hidden="true">·</span>
+                <a href="#terms-of-use" class="footer-legal-link" data-legal-open="terms">Terms of Use</a>
+            </nav>
+        </div>
+    </footer>
+    <script type="module" src="js/load-projects.js"></script>
+    <script src="js/legal-modal.js"></script>
+</body>
+</html>

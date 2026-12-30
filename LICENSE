@@ -14,7 +14,7 @@ Without prior written authorization from Tub Corporation, it is strictly prohibi
 - Redistribute or deploy public copies posing as the official portal.
 
 4. DISCLAIMER OF WARRANTY:
-The portal is provided "as is". Although security and encryption measures are applied through Supabase, Tub Corporation assumes no responsibility for misuse carried out by third parties in unofficial copies or external forks.
+The portal is provided "as is". Although security and encryption measures are applied through Firebase, Tub Corporation assumes no responsibility for misuse carried out by third parties in unofficial copies or external forks.
 
 5. THIRD-PARTY DATA & SERVICES:
 Cloning or forking this repository does not grant any access to the accounts, data, database, or private credentials of the official Tub Corporation instance.

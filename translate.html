@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translate Project - mapsbytub Translation Portal</title>
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="tub-banner">
+        <a href="./" class="brand" id="brand-link">
+            <span class="brand-pill">mapsbytub</span>
+            <span>Translation Portal</span>
+        </a>
+        <div class="nav-actions">
+            <span id="role-pill" class="btn btn-outline btn-sm"></span>
+            <a href="projects" class="btn btn-outline btn-sm" id="nav-projects">Projects</a>
+            <a href="profile" class="btn btn-outline btn-sm" id="nav-profile">My Profile</a>
+            <button onclick="logoutUser()" class="btn btn-danger btn-sm">Sign Out</button>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-head">
+            <div>
+                <h1 id="project-title">Loading project...</h1>
+                <p id="project-subtitle"></p>
+            </div>
+        </div>
+        <div class="editor-grid">
+            <aside class="tub-card">
+                <h2 style="font-size:1.05rem;margin-bottom:0.5rem;">Map Strings</h2>
+                <div class="legend">
+                    <span><i class="dot" style="background:var(--lime);"></i>Approved</span>
+                    <span><i class="dot" style="background:var(--sky);"></i>Suggestions</span>
+                    <span><i class="dot" style="background:#94a3b8;"></i>Empty</span>
+                </div>
+                <div id="string-list" class="string-list"></div>
+            </aside>
+            <section class="center-stack">
+                <div class="tub-card">
+                    <div id="center-meta" class="mono"
+                        style="font-size:0.78rem;color:var(--text-muted);margin-bottom:0.45rem;"></div>
+                    <h2 style="font-size:1.1rem;margin-bottom:0.65rem;">Source String</h2>
+                    <div id="center-source" class="source-box"></div>
+                    <div id="approved-box"></div>
+                </div>
+                <div class="tub-card">
+                    <h2 style="font-size:1.1rem;margin-bottom:0.35rem;">Suggest a Translation</h2>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">
+                        Posting as <strong id="imported-account-name"></strong>. Community suggestions are reviewed
+                        before approval.
+                    </p>
+                    <form id="suggestion-form">
+                        <div class="form-group">
+                            <label for="suggestion-textarea">Translation suggestion</label>
+                            <textarea id="suggestion-textarea" class="form-control" rows="4" required
+                                placeholder="Write your suggestion. Click a %%token%% once to warn, then again to insert..."></textarea>
+                            <div id="token-warning-box" style="display:none;"></div>
+                        </div>
+                        <div style="display:flex;gap:0.55rem;flex-wrap:wrap;">
+                            <button type="submit" class="btn btn-primary">Submit Suggestion</button>
+                            <button type="button" class="btn btn-outline"
+                                onclick="clearSuggestionTextarea()">Clear</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="tub-card">
+                    <h2 style="font-size:1.1rem;margin-bottom:0.85rem;">Community Suggestions</h2>
+                    <div id="suggestions-list"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="tub-footer">
+        <div class="tub-footer-inner">
+            <div class="footer-brand">
+                <img src="img/icon.png" alt="Tub Corporation logo" />
+                <div>
+                    <span class="footer-powered-label">Powered by</span>
+                    <span class="footer-brand-name">Tub Corporation</span>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; Tub Corporation - 2027</p>
+            <nav class="footer-socials" aria-label="Social media links">
+                <a href="https://sites.google.com/view/mapsbytub" target="_blank" rel="noopener"
+                    class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=sites.google.com&sz=32" alt="">
+                </a>
+                <a href="https://youtube.com/@mcmtuber/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=32" alt="">
+                </a>
+                <a href="https://facebook.com/mapsbytub/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=facebook.com&sz=32" alt="">
+                </a>
+                <a href="https://instagram.com/TubCorporation/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="">
+                </a>
+                <a href="https://discord.com/invite/C7aFhz3pEf/" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=discord.com&sz=32" alt="">
+                </a>
+                <a href="https://whatsapp.com/channel/0029VaW4AToKwqSQhc3p1B1n" target="_blank" rel="noopener" class="footer-social-link">
+                    <img src="https://www.google.com/s2/favicons?domain=whatsapp.com&sz=32" alt="">
+                </a>
+            </nav>
+        </div>
+        <div class="footer-legal-row">
+            <nav class="footer-legal-links" aria-label="Legal information">
+                <a href="#privacy-policy" class="footer-legal-link" data-legal-open="privacy">Privacy Policy</a>
+                <span aria-hidden="true">·</span>
+                <a href="#terms-of-use" class="footer-legal-link" data-legal-open="terms">Terms of Use</a>
+            </nav>
+        </div>
+    </footer>
+    <script type="module" src="js/translation-panel.js"></script>
+    <script src="js/legal-modal.js"></script>
+</body>
+</html>
