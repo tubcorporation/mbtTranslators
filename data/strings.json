@@ -411,12 +411,17 @@
                     ]
                 },
                 {
-                    "name": "General",
+                    "name": "Signs",
                     "strings": [
                         {
-                            "key": "general_safe_zone",
+                            "key": "safe_zone",
                             "source": "%%bold%%%%lime%%Safe Zone"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
                         {
                             "key": "general_start",
                             "source": "Start"
@@ -441,7 +446,7 @@
         {
             "id": "mcpe-escape-room-3",
             "title": "MCPE Escape Room 3",
-            "description": "Only the introduction is available for this map. The strings will be added gradually.",
+            "description": "",
             "version": "v1.1",
             "year": 2020,
             "image": "img/banners/mcpe-escape-room-3.png",
@@ -504,13 +509,59 @@
                             "source": "Welcome to MCPE Escape Room 3! You're locked in a small cave, and your objective is to escape. Craft the required 5 items to open the door and escape. Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": []
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "game_objective",
+                            "source": "%%orange%%Objective: %%white%%Craft these items to get a key that opens the door: Diamond Leggings, Diamond Sword, Diamond Chestplate, Diamond Helmet, Diamond Boots."
+                        },
+                        {
+                            "key": "objects_crafted_actionbar",
+                            "source": "%%amount%%/%%total%% Objects Crafted."
+                        },
+                        {
+                            "key": "door_open_text",
+                            "source": "The door is open!"
+                        },
+                        {
+                            "key": "crouch_text",
+                            "source": "%%bold%%%%orange%%[!] %%normal%%%%white%%Press LSHIFT, B or CROUCH button while walking."
+                        },
+                        {
+                            "key": "tbc_title",
+                            "source": "To be continued..."
+                        },
+                        {
+                            "key": "tbc_subtitle",
+                            "source": "...on %%quot%%MCPE Escape Room 4%%quot%%."
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "rip_sign",
+                            "source": "R.I.P. tubergamer\n(2018-2022)"
+                        },
+                        {
+                            "key": "get_pickaxe_sign",
+                            "source": "Get pickaxe"
+                        }
+                    ]
                 }
             ]
         },
         {
             "id": "troll-quest",
             "title": "Troll Quest",
-            "description": "Only the introduction is available for this map. The strings will be added gradually.",
+            "description": "",
             "version": "v1.2",
             "year": 2020,
             "image": "img/banners/troll-quest.png",
@@ -571,6 +622,45 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to Troll Quest! Troll Quest is a troll puzzle map, in the map... You have to avoid all of the traps and survive! You have to find all answer and don't get trolled! Good luck and enjoy!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "changelog_v1.2",
+                            "source": "- Fixed some bugs.\n- Support for 1.21.\n- Removed checkpoints and some structures.\n- Updated NPC's dialogues and lobby design."
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "real_button",
+                            "source": "Find the real button :P"
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "version_sign",
+                            "source": "%%version%%\n\nUpdated:\n%%julAbbr%%. %%day%%, %%year%%."
+                        },
+                        {
+                            "key": "start_Sign",
+                            "source": "Start"
+                        },
+                        {
+                            "key": "minefield_sign",
+                            "source": "%%bold%%%%red%%CAUTION!\n%%normal%%%%white%%Minefield!"
+                        },
+                        {
+                            "key": "spawned_debug_sign",
+                            "source": "Spawned here? Just stand on the pressure plate. :)"
                         }
                     ]
                 }
