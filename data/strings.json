@@ -277,7 +277,7 @@
         {
             "id": "mcpe-escape-room",
             "title": "MCPE Escape Room",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v2.1",
             "year": 2019,
             "image": "img/banners/mcpe-escape-room-1.png",
@@ -331,7 +331,17 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "MCPE Escape Room is an escape room puzzle map. All that you need is in there; find objects, clues and items. If you love escape room thematic maps, then this map is for you! Will you be able to beat it? Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "mcpe-escape-room-2",
@@ -431,7 +441,7 @@
         {
             "id": "mcpe-escape-room-3",
             "title": "MCPE Escape Room 3",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.1",
             "year": 2020,
             "image": "img/banners/mcpe-escape-room-3.png",
@@ -485,12 +495,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to MCPE Escape Room 3! You're locked in a small cave, and your objective is to escape. Craft the required 5 items to open the door and escape. Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "troll-quest",
             "title": "Troll Quest",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.2",
             "year": 2020,
             "image": "img/banners/troll-quest.png",
@@ -544,12 +564,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to Troll Quest! Troll Quest is a troll puzzle map, in the map... You have to avoid all of the traps and survive! You have to find all answer and don't get trolled! Good luck and enjoy!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison",
             "title": "Escape From The Prison",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v2.1",
             "year": 2020,
             "image": "img/banners/escape-from-the-prison-1.png",
@@ -603,12 +633,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Escape From The Prison is an escape room puzzle map based on a Minecraft prison. There are some jails, a kitchen, a big cafeteria, a big backyard, four floors and much more. Explore them all for getting new items and clues. Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "mcpe-escape-room-4",
             "title": "MCPE Escape Room 4",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.1",
             "year": 2020,
             "image": "img/banners/mcpe-escape-room-4.png",
@@ -662,12 +702,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to MCPE Escape Room 4! This time, you're locked inside a house and because of your skills, you can escape! Find objects, solve puzzles and similar to get out. Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "mcpe-escape-room-5",
             "title": "MCPE Escape Room 5",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.1",
             "year": 2020,
             "image": "img/banners/mcpe-escape-room-5.png",
@@ -721,12 +771,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to MCPE Escape Room 5! This time, you are locked in an unknown house, but you have got all the stuff to escape. Find buttons, levers, items or else to escape. That's all, good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "troll-quest-2",
             "title": "Troll Quest 2",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.1",
             "year": 2020,
             "image": "img/banners/troll-quest-2.png",
@@ -780,12 +840,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to Troll Quest 2! Are you able to join a challenge that there isn't what it looks? So... this is your challenge! Be strong and try to complete this troll, tricky map. That's all, good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-2",
             "title": "Escape From The Prison 2",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.3",
             "year": 2020,
             "image": "img/banners/escape-from-the-prison-2.png",
@@ -839,12 +909,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Escape From The Prison 2 is the continuation of %%quot%%Escape From The Prison%%quot%%, an escape room puzzle map based on a Minecraft prison. If you like to solve puzzles and challenges, then this map is for you. Will you be able to escape? Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "troll-quest-3",
             "title": "Troll Quest 3",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.3",
             "year": 2020,
             "image": "img/banners/troll-quest-3.png",
@@ -898,12 +978,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "A new map troll comes to Minecraft! Troll Quest 3 is the new troll map made by MCM Tuber. Are you able to beat all the traps and challenges? Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "library-escape",
             "title": "Library Escape",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.2",
             "year": 2021,
             "image": "img/banners/library-escape.png",
@@ -957,12 +1047,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Library Escape is a simple puzzle map, you're locked in a mysterious library and you need to escape. Break blocks, find items, do parkour, fix things or else. Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-3",
             "title": "Escape From The Prison 3",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.4",
             "year": 2021,
             "image": "img/banners/escape-from-the-prison-3.png",
@@ -1016,12 +1116,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to Escape From The Prison 3! This time, you were accused of having stolen a valuable piece and you have been arrested. Luckily, you have all the things there to escape. Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "mcpe-escape-room-unusual-worlds",
             "title": "MCPE Escape Room: Unusual Worlds",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.2",
             "year": 2021,
             "image": "img/banners/mcpe-escape-room-unusual-worlds.png",
@@ -1075,13 +1185,23 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "What will happen if Minecraft goes to the dark side? And if you are locked on a house in that side?? Welcome to MCPE Escape Room: Unusual Worlds! A short escape map."
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "mcpe-escape-room-odyssey",
             "title": "MCPE Escape Room: Odyssey",
-            "description": "",
-            "version": "v1.0",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
+            "version": "v1.21",
             "year": 2021,
             "image": "img/banners/mcpe-escape-room-odyssey.png",
             "targetLanguages": [
@@ -1134,13 +1254,23 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to MCPE Escape Room: Odyssey! A map which joins previous %%cursive%%MCPE Escape Room%%end_cursive%% maps. Explore part of the first map and new places, your objective is get into your apartment! Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-4",
             "title": "Escape From The Prison 4",
-            "description": "",
-            "version": "v1.0",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
+            "version": "v1.41",
             "year": 2022,
             "image": "img/banners/escape-from-the-prison-4.png",
             "targetLanguages": [
@@ -1193,12 +1323,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "The police arrested you because you look like a criminal. You get a life sentence, what will you do? Will you stay there or will you make an escape plan to escape? Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-back-to-origins",
             "title": "Escape From The Prison: Back To Origins",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.4",
             "year": 2023,
             "image": "img/banners/escape-from-the-prison-back-to-origins.png",
@@ -1252,12 +1392,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Escape From The Prison: Back To Origins is an escape room puzzle map based on a Minecraft prison. This map joins four structures from the last four %%quot%%Escape From The Prison%%quot%% saga maps. If you're an enthusiastic of escape rooms, then, this map is for you! Will you be able to beat every challenge and find the right clues to escape?"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "troll-quest-4",
             "title": "Troll Quest 4",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.0",
             "year": 2023,
             "image": "img/banners/troll-quest-4.png",
@@ -1311,12 +1461,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "A new challenge for %%quot%%Troll Quest%%quot%% map series begins again to Minecraft Bedrock! Try to avoid all fake traps as possible as you can and complete the map! Good luck and enjoy!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-mini",
             "title": "Escape From The Prison: Mini",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.0",
             "year": 2023,
             "image": "img/banners/escape-from-the-prison-mini.png",
@@ -1370,12 +1530,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Escape From The Prison: Mini is an escape room puzzle map based on a Minecraft prison's cell. This is the smallest %%quot%%Escape From The Prison%%quot%% saga map, it can be easy, but it's not... If you like escape room maps, then this map is for you! Will you be able to beat all the challenges? Then, good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "troll-quest-5",
             "title": "Troll Quest 5",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.0",
             "year": 2024,
             "image": "img/banners/troll-quest-5.png",
@@ -1429,12 +1599,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to Troll Quest 5! Are you able to avoid every single troll? So, this challenge is for you! Play and try to avoid every single trap to win. That's all, good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "tub-game-center",
             "title": "Tub Game Center",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.91",
             "year": 2024,
             "image": "img/banners/tub-game-center.png",
@@ -1488,13 +1668,23 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to Tub Game Center! A map which unites several minigames, like DeathRun and Parkour. Your main objective is to invite some friends (up to 40) and only have fun!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-5",
             "title": "Escape From The Prison 5",
             "description": "",
-            "version": "v1.4",
+            "version": "v1.41",
             "year": 2024,
             "image": "img/banners/escape-from-the-prison-5.png",
             "targetLanguages": [
@@ -1547,12 +1737,354 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "You are locked in a new prison (yes, again). But, you won't be alone this time! A guy is going to help you to escape, and find out what's happening behind that elevator. Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "changelog_v1.4",
+                            "source": "- Support for Bedrock v26.\n- Fixed some bugs.\n- Changed lobby's design.\n- Updated NPC's dialogues and design."
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "security_guard_title",
+                            "source": "Security Guard"
+                        },
+                        {
+                            "key": "take_keySg",
+                            "source": "Take his key"
+                        },
+                        {
+                            "key": "j_firstDiag",
+                            "source": "What are you doing? I'm still looking for what's behind that strange elevator, I also tried to get into but I wasn't able to do.\n\nWould you help me solving what's behind the elevator?"
+                        },
+                        {
+                            "key": "j_beSureButton",
+                            "source": "Be sure!"
+                        },
+                        {
+                            "key": "j_pickaxeDialog",
+                            "source": "<???> Ok! Then, take this pickaxe and break that wall."
+                        },
+                        {
+                            "key": "j_nameRevealDialog",
+                            "source": "<J.> Oh, my name is J. I will be waiting for you at the elevator and discover what's happening behind."
+                        },
+                        {
+                            "key": "elevator_GoingDown_dialog",
+                            "source": "<Elevator> Going down... Please wait."
+                        },
+                        {
+                            "key": "elevator_AlreadyHere_dialog",
+                            "source": "<Elevator> The elevator is already here."
+                        },
+                        {
+                            "key": "elevator_1Floor_dialog",
+                            "source": "<Elevator> 1st Floor."
+                        },
+                        {
+                            "key": "j_goodJob1_dialog",
+                            "source": "<J.> Good job! Unafortunately, I can't go up with you because they will kick me out of here. Here; take this, we'll speak with each other through the speakers. Be careful!"
+                        },
+                        {
+                            "key": "elevator_GoingUp_dialog",
+                            "source": "<Elevator> Going up... Please wait."
+                        },
+                        {
+                            "key": "elevator_2Floor_dialog",
+                            "source": "<Elevator> 2nd Floor."
+                        },
+                        {
+                            "key": "j_elevatorBroke_dialog",
+                            "source": "<J.> Oh no, the elevator broke. Afortunately, there is another way to get out from here."
+                        },
+                        {
+                            "key": "j_computer_dialog",
+                            "source": "<J.> Also, I previously read that the Police Hall activates with a computer. Try to turn it on, good luck!"
+                        },
+                        {
+                            "key": "elevator_broken_dialog",
+                            "source": "<Elevator> The elevator is broken."
+                        },
+                        {
+                            "key": "j_safe_dialog",
+                            "source": "<J.> The safe is just here, but I don't have the keys... Would you be able to find them? Good luck! - I have opened a jail where I suppose that can be the Safe keys."
+                        },
+                        {
+                            "key": "j_detonate_dialog",
+                            "source": "<J.> Oh, it seems you need a TNT to detonate. Find it!"
+                        },
+                        {
+                            "key": "j_illegalDocs_dialog",
+                            "source": "<J.> Woah! Look all those illegal documents that they made. We have to tell this to anyone and get this illegal prison closed forever. I'm waiting for you outside, go ahead!"
+                        },
+                        {
+                            "key": "j_reunited_dialog",
+                            "source": "You got the documents that they hide in their safe, we need to tell everyone what's happening here!"
+                        },
+                        {
+                            "key": "j_southest_dialog",
+                            "source": "<J.> We are on the southest part of the city, we need to tell everyone about the illegal prison, and try to get their help. When you notice everyone about, come back to me."
+                        },
+                        {
+                            "key": "j_notEveryoneNoticed_dialog",
+                            "source": "<J.> Hmm... There is someone left to notice, find him and come back."
+                        },
+                        {
+                            "key": "j_goodJob_dialog",
+                            "source": "<J.> Good job! But, there's one thing I want to show you. Let's back to the prison."
+                        },
+                        {
+                            "key": "j_openedNewRoom_dialog",
+                            "source": "<J.> I have opened a new room in the Police Hall, check it!"
+                        },
+                        {
+                            "key": "j_mace_dialog",
+                            "source": "<J.> It's the mace! Grab the tool and go downstairs to Cells #2, I have found something very suspicious..."
+                        },
+                        {
+                            "key": "j_oops_dialog",
+                            "source": "<J.> Oops... Did I scare you? Sorry, I was exploding a wall for you. If not, you won't be able to explore..."
+                        },
+                        {
+                            "key": "j_anotherPrison_dialog",
+                            "source": "<J.> What?! Another prison? Quick, break the entrance, and let's get in!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "take_key_pdlg",
+                            "source": "<%%player%%> I should take the key first."
+                        },
+                        {
+                            "key": "key_name",
+                            "source": "Key"
+                        },
+                        {
+                            "key": "crowbar_name",
+                            "source": "Crowbar"
+                        },
+                        {
+                            "key": "broke",
+                            "source": "Something has broke..."
+                        },
+                        {
+                            "key": "elevator_pdlg",
+                            "source": "<%%player%%> The elevator needs a key to work. I think there's a spare one in the Police Hall."
+                        },
+                        {
+                            "key": "crouch_text",
+                            "source": "%%bold%%%%orange%%[!] %%normal%%%%white%%Press LSHIFT, B or CROUCH button while walking."
+                        },
+                        {
+                            "key": "cell_opened",
+                            "source": "A cell has been opened..."
+                        },
+                        {
+                            "key": "power_enabled",
+                            "source": "The power is enabled now, maybe you can go through places that you couldn't before."
+                        },
+                        {
+                            "key": "youtuberName_hopper",
+                            "source": "Youtuber name:"
+                        },
+                        {
+                            "key": "cant_Leave",
+                            "source": "You can't leave yet. You need to discover what's happening behind the elevator."
+                        },
+                        {
+                            "key": "elevatorKey_item",
+                            "source": "Elevator Key"
+                        },
+                        {
+                            "key": "pig_minigame",
+                            "source": "%%orange%%Objective: %%white%%Move the pig to the end using the carrot and the stick."
+                        },
+                        {
+                            "key": "door_opened_text",
+                            "source": "A door has been opened somewhere..."
+                        },
+                        {
+                            "key": "dont_need_computer_text",
+                            "source": "%%lightred%%You don't need the computer anymore."
+                        },
+                        {
+                            "key": "secret_dialog",
+                            "source": "%%cursive%%Welcome back, %%orange%%%%creator%%%%white%%!"
+                        },
+                        {
+                            "key": "secretButton_dialog",
+                            "source": "The Storage has been opened! %%cursive%%btw, enjoy the %%secret%% :)"
+                        },
+                        {
+                            "key": "secret_passage_dialog",
+                            "source": "A secret passage has been opened..."
+                        },
+                        {
+                            "key": "debug_tnt_sign",
+                            "source": "%%cursive%%(The chest must be empty to continue)"
+                        },
+                        {
+                            "key": "safeKey_item",
+                            "source": "Safe key"
+                        },
+                        {
+                            "key": "book_title",
+                            "source": "Super secret doc"
+                        },
+                        {
+                            "key": "book_author",
+                            "source": "PS: Police St."
+                        },
+                        {
+                            "key": "cellKey_item",
+                            "source": "Cell Key"
+                        },
+                        {
+                            "key": "book_page1_text",
+                            "source": "PS: Police Station\n\n====================\n\n\nSUPER SECRET DOCUMENTS\n\n\n===================="
+                        },
+                        {
+                            "key": "book_page2_text",
+                            "source": "ILLEGAL PRISON CONSTRUCTION:\n\n%%cursive%%At the beginning, I have built this prison with the objective that anyone who's close will keep here forever.\n\nI only care about money and reliquies, not other...\n\n-%%AugAbbr%%. %%day%%, %%year%%."
+                        },
+                        {
+                            "key": "done_npc_button",
+                            "source": "Done!"
+                        },
+                        {
+                            "key": "notice_npc_button",
+                            "source": "Notice"
+                        },
+                        {
+                            "key": "alreadyNoticed_alert",
+                            "source": "%%lightred%%You've already noticed him."
+                        },
+                        {
+                            "key": "tbc_dialog",
+                            "source": "You and J. discovered a new strucutre, he's sure that can be the same as the prison you were in. To be continued... at a new EFTP map."
+                        },
+                        {
+                            "key": "debug_cantbreak_alert",
+                            "source": "%%lightred%%You can't break that block."
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "storage_sign",
+                            "source": "Storage"
+                        },
+                        {
+                            "key": "cells1_indicator",
+                            "source": "Cells #1\n-->"
+                        },
+                        {
+                            "key": "cafeteria_sign",
+                            "source": "Cafeteria"
+                        },
+                        {
+                            "key": "meetingRoom_sign",
+                            "source": "Meeting Room"
+                        },
+                        {
+                            "key": "cells2_sign",
+                            "source": "Cells #2"
+                        },
+                        {
+                            "key": "cells_indicator",
+                            "source": "<< Cells #1\nCells #2 >>"
+                        },
+                        {
+                            "key": "meetingRoom_Indicator_Left",
+                            "source": "Meeting Room\n<--"
+                        },
+                        {
+                            "key": "meetingRoom_Indicator_Right",
+                            "source": "Meeting Room\n-->"
+                        },
+                        {
+                            "key": "policeHall_sign",
+                            "source": "Police Hall"
+                        },
+                        {
+                            "key": "observatory_sign",
+                            "source": "Observatory"
+                        },
+                        {
+                            "key": "onlyStaff_sign",
+                            "source": "Only staff"
+                        },
+                        {
+                            "key": "exit_Sign",
+                            "source": "Exit"
+                        },
+                        {
+                            "key": "mysteriousSign",
+                            "source": "???\n\n(Place on the first slot)"
+                        },
+                        {
+                            "key": "moreXp_Sign",
+                            "source": "Get more XP:"
+                        },
+                        {
+                            "key": "ps_PoliceStation_sign",
+                            "source": "Pacific State:\nPolice Station"
+                        },
+                        {
+                            "key": "start_Sign",
+                            "source": "Start"
+                        },
+                        {
+                            "key": "finish_Sign",
+                            "source": "Finish %%arrowDown%%"
+                        },
+                        {
+                            "key": "leave_computer_sign",
+                            "source": "Leave Computer"
+                        },
+                        {
+                            "key": "safe_sign",
+                            "source": "Safe"
+                        },
+                        {
+                            "key": "weapons_keys",
+                            "source": "Weapons"
+                        },
+                        {
+                            "key": "pressMe_Sign",
+                            "source": "Press me!"
+                        },
+                        {
+                            "key": "ps_darkPrison_sign",
+                            "source": "Pacific State:\nDark Prison"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-unusual-worlds",
             "title": "Escape From The Prison: Unusual Worlds",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.31",
             "year": 2024,
             "image": "img/banners/escape-from-the-prison-unusual-worlds.png",
@@ -1606,12 +2138,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Last time, you allied with J., a guy who helped you to escape at Escape From The Prison 5. But the adventure hasn't ended yet! Discover the dark prison and discover what's happening in there. Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "mcpe-escape-room-back-to-origins",
             "title": "MCPE Escape Room: Back To Origins",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.1",
             "year": 2024,
             "image": "img/banners/mcpe-escape-room-back-to-origins.png",
@@ -1665,12 +2207,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to MCPE Escape Room: Back To Origins! It seems that you return to the past and encounter the obstacles that you overcame long ago, but... not everything is as you remember. Will you be able to escape? Good luck!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "tub-game-center-2",
             "title": "Tub Game Center 2: The Quest",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.0",
             "year": 2025,
             "image": "img/banners/tub-game-center-2.png",
@@ -1724,12 +2276,22 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "Welcome to Tub Game Center 2: The Quest! Challenge yourself against lots of quests which are needed pro abilities. Can you beat them all? Then, let's do it!"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "escape-from-the-prison-odyssey",
             "title": "Escape From The Prison: Odyssey",
-            "description": "",
+            "description": "Only the introduction is available for this map. The strings will be added gradually.",
             "version": "v1.0",
             "year": 2026,
             "image": "img/banners/escape-from-the-prison-odyssey.jpg",
@@ -1783,7 +2345,17 @@
                     "name": "Türkçe"
                 }
             ],
-            "sections": []
+            "sections": [
+                {
+                    "name": "Introduction",
+                    "strings": [
+                        {
+                            "key": "brief_intro",
+                            "source": "The story of %%quot%%Escape From The Prison%%quot%% saga continues! Alone again, you will have to solve mysteries and face dangers on your own. Will you be able to get into the end of what's going on?"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
