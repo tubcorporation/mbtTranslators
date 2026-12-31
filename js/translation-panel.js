@@ -291,9 +291,33 @@ window.rejectSuggestion = rejectSuggestion;
   document.getElementById('imported-account-name').textContent = accountDisplayName;
 
   const params = new URLSearchParams(window.location.search);
-  targetLang = params.get('target') || 'es';
+  const projectParam = (params.get('project') || '').trim();
+  const targetParam = (params.get('target') || '').trim().toLowerCase();
+
   const json = await (await fetch('data/strings.json')).json();
-  projectData = json.projects.find((p) => p.id === params.get('project')) || json.projects[0];
+  const projects = Array.isArray(json.projects) ? json.projects : [];
+  projectData = projects.find((p) => p.id === projectParam);
+
+  if (!projectData) {
+    window.location.replace('projects');
+    return;
+  }
+
+  const supportedLanguages = Array.isArray(projectData.targetLanguages)
+    ? projectData.targetLanguages
+    : [];
+  const matchedLang = supportedLanguages.find(
+    (l) => String(l.code || '').toLowerCase() === targetParam
+  );
+
+  if (!targetParam || !matchedLang) {
+    const msg = 'That language is not supported on this project.';
+    sessionStorage.setItem('projects_error_message', msg);
+    window.location.replace(`projects?error=${encodeURIComponent(msg)}`);
+    return;
+  }
+
+  targetLang = matchedLang.code;
   document.getElementById('project-title').textContent = projectData.title;
   document.getElementById('project-subtitle').textContent = `Target language: ${targetLang.toUpperCase()}`;
 

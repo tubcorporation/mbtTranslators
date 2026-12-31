@@ -9,12 +9,46 @@ let allProjects = [];
   const label = await getMyIdentityLabel(user);
   document.getElementById('user-pill').textContent = `Logged in as: ${label} (${role})`;
 
+  showErrorBanner();
+
   const data = await (await fetch('data/strings.json')).json();
   allProjects = Array.isArray(data.projects) ? data.projects : [];
 
   setupSearch();
   renderProjects(allProjects);
 })();
+
+function showErrorBanner() {
+  const params = new URLSearchParams(window.location.search);
+  const queryError = params.get('error');
+  const storedError = sessionStorage.getItem('projects_error_message');
+  const message =
+    storedError ||
+    (queryError === 'unsupported_language'
+      ? 'That language is not supported on this project.'
+      : queryError);
+
+  if (!message) return;
+  sessionStorage.removeItem('projects_error_message');
+
+  const main = document.querySelector('main.container');
+  const pageHead = main?.querySelector('.page-head');
+  if (!main || !pageHead) return;
+
+  const alertEl = document.createElement('div');
+  alertEl.className = 'alert alert-error';
+  alertEl.style.display = 'block';
+  alertEl.setAttribute('role', 'alert');
+  alertEl.textContent = message;
+
+  pageHead.insertAdjacentElement('afterend', alertEl);
+
+  if (params.has('error')) {
+    params.delete('error');
+    const cleanUrl = `${window.location.pathname}${params.toString() ? `?${params.toString()}` : ''}`;
+    window.history.replaceState({}, '', cleanUrl);
+  }
+}
 
 function setupSearch() {
   const input = document.getElementById('project-search');
