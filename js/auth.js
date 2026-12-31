@@ -34,6 +34,12 @@ const AUTH_ERROR_MESSAGES = {
   'auth/email-already-in-use': 'That email is already registered.'
 };
 
+const loginForm = document.getElementById('login-form');
+const registerForm = document.getElementById('register-form');
+const loginEmailInput = document.getElementById('login-email');
+const loginPasswordInput = document.getElementById('login-password');
+const registerPasswordInput = document.getElementById('register-password');
+
 function getAuthErrorMessage(err, fallback = 'Authentication failed.') {
   const code = err?.code || '';
   return AUTH_ERROR_MESSAGES[code] || err?.message || fallback;
@@ -61,14 +67,14 @@ function hideAlert() {
 
 function updateStrengthUI() {
   if (currentMode !== 'register') return;
-  const { score, label, color } = evaluatePasswordStrength(document.getElementById('password').value);
+  const { score, label, color } = evaluatePasswordStrength(registerPasswordInput.value);
   document.querySelectorAll('#register-strength .strength-bar').forEach((b, i) => {
     b.style.background = i < score ? color : 'var(--border)';
   });
   document.getElementById('strength-label').textContent = `Strength: ${label}`;
 }
 
-document.getElementById('password').addEventListener('input', updateStrengthUI);
+registerPasswordInput.addEventListener('input', updateStrengthUI);
 
 function switchMode(mode) {
   currentMode = mode;
@@ -78,23 +84,16 @@ function switchMode(mode) {
   document.getElementById('tab-reset').classList.toggle('active', mode === 'reset');
 
   const isReset = mode === 'reset';
-  document.getElementById('auth-form').style.display = isReset ? 'none' : 'block';
+  const isReg = mode === 'register';
+
+  loginForm.style.display = !isReset && !isReg ? 'block' : 'none';
+  registerForm.style.display = !isReset && isReg ? 'block' : 'none';
   document.getElementById('reset-panel').style.display = isReset ? 'block' : 'none';
+
   if (isReset) {
     document.getElementById('update-password-box').style.display = resetOobCode ? 'block' : 'none';
     return;
   }
-
-  const isReg = mode === 'register';
-  document.getElementById('name-group').style.display = isReg ? 'block' : 'none';
-  document.getElementById('translator-name').required = isReg;
-  document.getElementById('username-group').style.display = isReg ? 'block' : 'none';
-  document.getElementById('translator-username').required = isReg;
-  document.getElementById('confirm-password-group').style.display = isReg ? 'block' : 'none';
-  document.getElementById('confirm-password').required = isReg;
-  document.getElementById('register-strength').style.display = isReg ? 'block' : 'none';
-  document.getElementById('register-legal-notice').style.display = isReg ? 'block' : 'none';
-  document.getElementById('submit-btn').textContent = isReg ? 'Create Account' : 'Sign In';
   updateStrengthUI();
 }
 
@@ -126,24 +125,22 @@ window.switchMode = switchMode;
   }
   if (mode === 'reset') switchMode('reset');
   else if (mode === 'register') switchMode('register');
+  else switchMode('login');
 })();
 
-document.getElementById('auth-form').addEventListener('submit', async (e) => {
+loginForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (isSubmitting) return;
   hideAlert();
 
-  const rawEmail = document.getElementById('email').value;
+  const rawEmail = loginEmailInput.value;
   if (rawEmail.trim().startsWith('@')) {
     return showAlert('Sign in with your email address only. Usernames cannot be used to sign in.');
   }
 
   const email = normalizeEmail(rawEmail);
-  const password = document.getElementById('password').value;
-  const confirmPass = document.getElementById('confirm-password').value;
-  const rawName = document.getElementById('translator-name').value.trim();
-  const username = normalizeUsername(document.getElementById('translator-username').value);
-  const btn = document.getElementById('submit-btn');
+  const password = loginPasswordInput.value;
+  const btn = document.getElementById('login-submit-btn');
 
   if (!isValidEmail(email)) return showAlert('Enter a valid email address.');
   if (password.length < 8) return showAlert('Password must be at least 8 characters.');
@@ -151,52 +148,75 @@ document.getElementById('auth-form').addEventListener('submit', async (e) => {
   isSubmitting = true;
   btn.disabled = true;
   try {
-    if (currentMode === 'register') {
-      if (rawName.length < 2) throw new Error('Display name must be at least 2 characters.');
-      if (!isValidUsername(username)) throw new Error('Username must be 3-24 characters (a-z, 0-9, _).');
-      if (password !== confirmPass) throw new Error('Passwords do not match.');
-
-      const cred = await createUserWithEmailAndPassword(auth, email, password);
-      const uid = cred.user.uid;
-      const sessionVersion = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
-
-      try {
-        await runTransaction(db, async (tx) => {
-          const unameRef = doc(db, 'usernames', username);
-          const unameSnap = await tx.get(unameRef);
-          if (unameSnap.exists()) {
-            throw new Error('This username is already taken.');
-          }
-          tx.set(unameRef, { uid, createdAt: serverTimestamp() });
-          tx.set(doc(db, 'profiles', uid), {
-            email,
-            displayName: rawName,
-            username,
-            usernameLower: username,
-            role: 'translator',
-            sessionVersion,
-            createdAt: serverTimestamp()
-          });
-        });
-      } catch (txErr) {
-        await signOut(auth).catch(() => {});
-        throw txErr;
-      }
-
-      await updateProfile(cred.user, { displayName: rawName }).catch(() => {});
-      await sendEmailVerification(cred.user);
+    const cred = await signInWithEmailAndPassword(auth, email, password);
+    if (!cred.user.emailVerified) {
+      await sendEmailVerification(cred.user).catch(() => {});
       await signOut(auth);
-      showAlert('Account created. Check your inbox to verify your email before signing in.', 'success');
-    } else {
-      const cred = await signInWithEmailAndPassword(auth, email, password);
-      if (!cred.user.emailVerified) {
-        await sendEmailVerification(cred.user).catch(() => {});
-        await signOut(auth);
-        throw new Error('Please verify your email address first. We sent a fresh verification link.');
-      }
-      await rotateSessionVersion(cred.user.uid, cred.user.email);
-      window.location.href = 'projects';
+      throw new Error('Please verify your email address first. We sent a verification link. Check your Spam inbox in case that the email does not arrive.');
     }
+    await rotateSessionVersion(cred.user.uid, cred.user.email);
+    window.location.href = 'projects';
+  } catch (err) {
+    showAlert(getAuthErrorMessage(err));
+  } finally {
+    isSubmitting = false;
+    btn.disabled = false;
+  }
+});
+
+registerForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (isSubmitting) return;
+  hideAlert();
+
+  const rawEmail = document.getElementById('register-email').value;
+  const email = normalizeEmail(rawEmail);
+  const password = registerPasswordInput.value;
+  const confirmPass = document.getElementById('confirm-password').value;
+  const rawName = document.getElementById('translator-name').value.trim();
+  const username = normalizeUsername(document.getElementById('translator-username').value);
+  const btn = document.getElementById('register-submit-btn');
+
+  if (!isValidEmail(email)) return showAlert('Enter a valid email address.');
+  if (password.length < 8) return showAlert('Password must be at least 8 characters.');
+  if (rawName.length < 2) return showAlert('Display name must be at least 2 characters.');
+  if (!isValidUsername(username)) return showAlert('Username must be 3-24 characters (a-z, 0-9, _).');
+  if (password !== confirmPass) return showAlert('Passwords do not match.');
+
+  isSubmitting = true;
+  btn.disabled = true;
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, email, password);
+    const uid = cred.user.uid;
+    const sessionVersion = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+
+    try {
+      await runTransaction(db, async (tx) => {
+        const unameRef = doc(db, 'usernames', username);
+        const unameSnap = await tx.get(unameRef);
+        if (unameSnap.exists()) {
+          throw new Error('This username is already taken.');
+        }
+        tx.set(unameRef, { uid, createdAt: serverTimestamp() });
+        tx.set(doc(db, 'profiles', uid), {
+          email,
+          displayName: rawName,
+          username,
+          usernameLower: username,
+          role: 'translator',
+          sessionVersion,
+          createdAt: serverTimestamp()
+        });
+      });
+    } catch (txErr) {
+      await signOut(auth).catch(() => {});
+      throw txErr;
+    }
+
+    await updateProfile(cred.user, { displayName: rawName }).catch(() => {});
+    await sendEmailVerification(cred.user);
+    await signOut(auth);
+    showAlert('Account created. Check your inbox to verify your email before signing in. Check your Spam inbox in case that the email does not arrive.', 'success');
   } catch (err) {
     showAlert(getAuthErrorMessage(err));
   } finally {
@@ -217,7 +237,7 @@ async function sendRecoveryEmail() {
   try {
     const continueUrl = new URL('auth?mode=reset', window.location.href).toString();
     await sendPasswordResetEmail(auth, email, { url: continueUrl });
-    showAlert('If the account exists, a recovery link has been sent.', 'success');
+    showAlert('If the account exists, a recovery link has been sent. Check your Spam inbox in case that the email does not arrive.', 'success');
   } catch (err) {
     showAlert(getAuthErrorMessage(err, 'Could not send recovery link.'));
   } finally {
@@ -229,7 +249,7 @@ async function sendRecoveryEmail() {
 async function completePasswordReset() {
   if (isSubmitting) return;
   hideAlert();
-  if (!resetOobCode) return showAlert('Missing recovery code. Open the link from your email.');
+  if (!resetOobCode) return showAlert('Missing recovery code. Open the link from your email. Check your Spam inbox in case that the email does not arrive.');
 
   const p1 = document.getElementById('new-password').value;
   const p2 = document.getElementById('new-password-confirm').value;

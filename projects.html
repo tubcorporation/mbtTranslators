@@ -25,9 +25,18 @@
                 <h1>Select a project:</h1>
                 <p>Choose a map and language to submit translation suggestions.</p>
             </div>
+            <div class="form-group" style="margin-bottom:0;min-width:min(100%, 300px);flex:0 1 340px;">
+                <label for="project-search">Search project by name</label>
+                <div style="display:flex;gap:0.45rem;align-items:center;">
+                    <input type="search" id="project-search" class="form-control"
+                        placeholder="e.g. Escape From The Prison..." autocomplete="off" />
+                    <button type="button" id="clear-search-btn" class="btn btn-outline btn-sm"
+                        style="display:none;white-space:nowrap;">Clear</button>
+                </div>
+            </div>
         </div>
         <div id="projects-container"
-            style="display:grid;grid-template-columns:repeat(auto-fill,minmax(315px,1fr));gap:1.25rem;">
+            style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%, 315px),1fr));gap:1.25rem;">
             <p style="color:var(--text-muted);">Loading projects...</p>
         </div>
     </main>

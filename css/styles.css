@@ -801,3 +801,83 @@ textarea.form-control {
     color: var(--text-muted);
     margin-top: 0.35rem;
 }
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+.editor-grid,
+.center-stack,
+.tub-card,
+.string-list,
+.string-item,
+.page-head > div {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.tub-banner {
+    max-width: 100%;
+}
+
+.brand,
+.nav-actions {
+    min-width: 0;
+    max-width: 100%;
+}
+
+#role-pill {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.string-item > div:last-child,
+.source-box,
+.suggestion-card .mono,
+.approved-panel .mono {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.token-badge,
+.token-btn {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+
+@media (max-width: 640px) {
+    .tub-banner {
+        padding: 0.75rem 1rem;
+    }
+
+    .container {
+        padding: 1.25rem 0.9rem 2.25rem;
+    }
+
+    .tub-card {
+        padding: 1rem;
+        border-radius: var(--radius-md);
+    }
+
+    .string-list {
+        max-height: 42vh;
+    }
+
+    #role-pill {
+        white-space: normal;
+        text-align: left;
+        line-height: 1.25;
+    }
+
+    .nav-actions .btn,
+    .nav-actions a.btn {
+        flex: 1 1 auto;
+    }
+}

@@ -1,21 +1,60 @@
 import { requireAuth, getMyRole, getMyIdentityLabel } from './firebase-config.js';
 
+let allProjects = [];
+
 (async () => {
   const user = await requireAuth();
   if (!user) return;
   const role = await getMyRole(user);
   const label = await getMyIdentityLabel(user);
   document.getElementById('user-pill').textContent = `Logged in as: ${label} (${role})`;
+
   const data = await (await fetch('data/strings.json')).json();
-  renderProjects(data.projects || []);
+  allProjects = Array.isArray(data.projects) ? data.projects : [];
+
+  setupSearch();
+  renderProjects(allProjects);
 })();
 
-function renderProjects(projects) {
+function setupSearch() {
+  const input = document.getElementById('project-search');
+  const clearBtn = document.getElementById('clear-search-btn');
+  if (!input) return;
+
+  const applyFilter = () => {
+    const query = input.value.trim().toLowerCase();
+    if (clearBtn) {
+      clearBtn.style.display = query ? 'inline-flex' : 'none';
+    }
+
+    if (!query) {
+      renderProjects(allProjects);
+      return;
+    }
+
+    const filtered = allProjects.filter((project) =>
+      String(project.title || '').toLowerCase().includes(query)
+    );
+    renderProjects(filtered, query);
+  };
+
+  input.addEventListener('input', applyFilter);
+  clearBtn?.addEventListener('click', () => {
+    input.value = '';
+    applyFilter();
+    input.focus();
+  });
+}
+
+function renderProjects(projects, query = '') {
   const container = document.getElementById('projects-container');
   container.innerHTML = '';
 
   if (!projects.length) {
-    container.innerHTML = '<p style="color:var(--text-muted);">No translations or strings available</p>';
+    const message = query
+      ? `No projects found matching "${escapeHtml(query)}".`
+      : 'No translations or strings available';
+    container.innerHTML = `<p style="color:var(--text-muted);">${message}</p>`;
     return;
   }
 
@@ -36,6 +75,7 @@ function renderProjects(projects) {
     card.className = 'tub-card';
     card.style.display = 'flex';
     card.style.flexDirection = 'column';
+    card.style.minWidth = '0';
 
     const availabilityBlock = hasAvailability
       ? `
@@ -51,18 +91,26 @@ function renderProjects(projects) {
         `;
 
     card.innerHTML = `
-      <img src="${project.image}" alt="${project.title}" style="width:100%;height:175px;object-fit:cover;border-radius:12px;margin-bottom:1rem;background:var(--surface-2);" />
+      <img src="${project.image}" alt="${escapeHtml(project.title)}" style="width:100%;height:175px;object-fit:cover;border-radius:12px;margin-bottom:1rem;background:var(--surface-2);" />
       <div class="project-meta">
         <span class="brand-pill">${project.year}</span>
         <span class="btn btn-outline btn-sm">${project.version}</span>
         <span class="btn btn-outline btn-sm">${totalStrings} strings</span>
       </div>
-      <h2 style="font-size:1.2rem;margin-bottom:0.4rem;">${project.title}</h2>
-      <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.1rem;flex:1;">${project.description}</p>
+      <h2 style="font-size:1.2rem;margin-bottom:0.4rem;">${escapeHtml(project.title)}</h2>
+      <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.1rem;flex:1;">${escapeHtml(project.description || '')}</p>
       ${availabilityBlock}
     `;
     container.appendChild(card);
   });
+}
+
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
 }
 
 function openProject(projectId) {
