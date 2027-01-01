@@ -340,6 +340,42 @@
                             "source": "MCPE Escape Room is an escape room puzzle map. All that you need is in there; find objects, clues and items. If you love escape room thematic maps, then this map is for you! Will you be able to beat it? Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -737,6 +773,42 @@
                             "source": "Escape From The Prison is an escape room puzzle map based on a Minecraft prison. There are some jails, a kitchen, a big cafeteria, a big backyard, four floors and much more. Explore them all for getting new items and clues. Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -804,6 +876,42 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to MCPE Escape Room 4! This time, you're locked inside a house and because of your skills, you can escape! Find objects, solve puzzles and similar to get out. Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -875,6 +983,42 @@
                             "source": "Welcome to MCPE Escape Room 5! This time, you are locked in an unknown house, but you have got all the stuff to escape. Find buttons, levers, items or else to escape. That's all, good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -942,6 +1086,42 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to Troll Quest 2! Are you able to join a challenge that there isn't what it looks? So... this is your challenge! Be strong and try to complete this troll, tricky map. That's all, good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -1013,6 +1193,42 @@
                             "source": "Escape From The Prison 2 is the continuation of %%quot%%Escape From The Prison%%quot%%, an escape room puzzle map based on a Minecraft prison. If you like to solve puzzles and challenges, then this map is for you. Will you be able to escape? Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -1080,6 +1296,42 @@
                         {
                             "key": "brief_intro",
                             "source": "A new map troll comes to Minecraft! Troll Quest 3 is the new troll map made by MCM Tuber. Are you able to beat all the traps and challenges? Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -1151,6 +1403,42 @@
                             "source": "Library Escape is a simple puzzle map, you're locked in a mysterious library and you need to escape. Break blocks, find items, do parkour, fix things or else. Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -1218,6 +1506,42 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to Escape From The Prison 3! This time, you were accused of having stolen a valuable piece and you have been arrested. Luckily, you have all the things there to escape. Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -1289,6 +1613,42 @@
                             "source": "What will happen if Minecraft goes to the dark side? And if you are locked on a house in that side?? Welcome to MCPE Escape Room: Unusual Worlds! A short escape map."
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -1356,6 +1716,42 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to MCPE Escape Room: Odyssey! A map which joins previous %%cursive%%MCPE Escape Room%%end_cursive%% maps. Explore part of the first map and new places, your objective is get into your apartment! Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -1427,6 +1823,42 @@
                             "source": "The police arrested you because you look like a criminal. You get a life sentence, what will you do? Will you stay there or will you make an escape plan to escape? Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -1496,14 +1928,50 @@
                             "source": "Escape From The Prison: Back To Origins is an escape room puzzle map based on a Minecraft prison. This map joins four structures from the last four %%quot%%Escape From The Prison%%quot%% saga maps. If you're an enthusiastic of escape rooms, then, this map is for you! Will you be able to beat every challenge and find the right clues to escape?"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
         {
             "id": "troll-quest-4",
             "title": "Troll Quest 4",
-            "description": "Only the introduction is available for this map. The strings will be added gradually.",
-            "version": "v1.0",
+            "description": "",
+            "version": "v1.01",
             "year": 2023,
             "image": "img/banners/troll-quest-4.png",
             "targetLanguages": [
@@ -1563,6 +2031,42 @@
                         {
                             "key": "brief_intro",
                             "source": "A new challenge for %%quot%%Troll Quest%%quot%% map series begins again to Minecraft Bedrock! Try to avoid all fake traps as possible as you can and complete the map! Good luck and enjoy!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "changelog_v1.01",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -1634,6 +2138,42 @@
                             "source": "Escape From The Prison: Mini is an escape room puzzle map based on a Minecraft prison's cell. This is the smallest %%quot%%Escape From The Prison%%quot%% saga map, it can be easy, but it's not... If you like escape room maps, then this map is for you! Will you be able to beat all the challenges? Then, good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -1703,6 +2243,42 @@
                             "source": "Welcome to Troll Quest 5! Are you able to avoid every single troll? So, this challenge is for you! Play and try to avoid every single trap to win. That's all, good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -1770,6 +2346,42 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to Tub Game Center! A map which unites several minigames, like DeathRun and Parkour. Your main objective is to invite some friends (up to 40) and only have fun!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -2242,6 +2854,42 @@
                             "source": "Last time, you allied with J., a guy who helped you to escape at Escape From The Prison 5. But the adventure hasn't ended yet! Discover the dark prison and discover what's happening in there. Good luck!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -2309,6 +2957,42 @@
                         {
                             "key": "brief_intro",
                             "source": "Welcome to MCPE Escape Room: Back To Origins! It seems that you return to the past and encounter the obstacles that you overcame long ago, but... not everything is as you remember. Will you be able to escape? Good luck!"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
@@ -2380,6 +3064,42 @@
                             "source": "Welcome to Tub Game Center 2: The Quest! Challenge yourself against lots of quests which are needed pro abilities. Can you beat them all? Then, let's do it!"
                         }
                     ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
                 }
             ]
         },
@@ -2447,6 +3167,42 @@
                         {
                             "key": "brief_intro",
                             "source": "The story of %%quot%%Escape From The Prison%%quot%% saga continues! Alone again, you will have to solve mysteries and face dangers on your own. Will you be able to get into the end of what's going on?"
+                        }
+                    ]
+                },
+                {
+                    "name": "Changelog",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "NPCs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Game",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "Signs",
+                    "strings": [
+                        {
+                            "key": "",
+                            "source": ""
                         }
                     ]
                 }
