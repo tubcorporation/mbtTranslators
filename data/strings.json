@@ -512,7 +512,12 @@
                 },
                 {
                     "name": "Changelog",
-                    "strings": []
+                    "strings": [
+                        {
+                            "key": "changelog_v1.2",
+                            "source": "- Support for Bedrock v26.\n- Updated lobby's design.\n- Fixed some bugs.\n- Made some UI improvements.\n- Updated NPC's dialogues and design."
+                        }
+                    ]
                 },
                 {
                     "name": "Game",
