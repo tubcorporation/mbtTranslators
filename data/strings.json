@@ -1710,7 +1710,7 @@
         {
             "id": "troll-quest-4",
             "title": "Troll Quest 4",
-            "description": "Only the introduction is available for this map. The strings will be added gradually.",
+            "description": "",
             "version": "v1.01",
             "year": 2023,
             "image": "img/banners/troll-quest-4.png",
@@ -1776,19 +1776,45 @@
                 },
                 {
                     "name": "Changelog",
-                    "strings": []
-                },
-                {
-                    "name": "NPCs",
-                    "strings": []
+                    "strings": [
+                        {
+                            "key": "changelog_v1.01",
+                            "source": "- Support for Bedrock v26.\n- Fixed some bugs.\n- Changed lobby's design.\n- Updated NPC's dialogues."
+                        }
+                    ]
                 },
                 {
                     "name": "Game",
-                    "strings": []
+                    "strings": [
+                        {
+                            "key": "realButton_tellraw",
+                            "source": "%%cyan%%Find the real button"
+                        }]
                 },
                 {
                     "name": "Signs",
-                    "strings": []
+                    "strings": [
+                        {
+                            "key": "warningTnt_sign",
+                            "source": "WARNING, TNT!"
+                        },
+                        {
+                            "key": "hintArrowDown_sign",
+                            "source": "Hint:\n%%arrowDown%%"
+                        },
+                        {
+                            "key": "nope_sign",
+                            "source": "Nope!"
+                        },
+                        {
+                            "key": "goDown_sign",
+                            "source": "Hint:\n\nGo down!"
+                        },
+                        {
+                            "key": "breakHere_sign",
+                            "source": "Break here with the pickaxe\n%%arrowDown%%"
+                        }
+                    ]
                 }
             ]
         },
